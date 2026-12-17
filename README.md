@@ -1,8 +1,8 @@
-## Olá, Mun- Opá força do hábito😅 <br>Oi, me chamo Mateus Roberto!
+## Olá, Mun- Opá força do hábito <br>Oi, me chamo Mateus Roberto!
 
 
 - <strong>Um pouco sobre mim</strong>: tenho 19 anos, meu futuro vai depender de mim e não de uma IA, se o pior acontecer minha parte eu fiz e bem feito assim como em qualquer coisa que faço. pretendo ser dev "FullStack" e trabalhar com qualquer coisa e ter execelência no que faço.
-- Estudando no momento:<br><img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"> <img width='60.5px' height='26px' src='https://files.softicons.com/download/internet-cons/flag-icons-by-custom-icon-design/png/128/United-Kingdom-Flag.png' alt='english'>
+- Estudando no momento:<br><img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"> <img width='60.5px' height='40px'  src='https://files.softicons.com/download/internet-cons/flag-icons-by-custom-icon-design/png/128/United-Kingdom-Flag.png' alt='english'>
 - Pretendo Estudar:<br><img alt="Python" src="https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white"> <img alt="ReactJs" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"> <img alt="MySql" src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white"> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"> <img src='https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white' alt='c-sharp'> <sup>Ou</sup> <img src='https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white' alt='Java'>
 
 
@@ -18,7 +18,7 @@
 <img align="center" alt="HTML5" width="60px" src="https://raw.githubusercontent.com/tandpfun/skill-icons/65dea6c4eaca7da319e552c09f4cf5a9a8dab2c8/icons/HTML.svg"> -
 <img align="center" alt="CSS3" width="60px" src="https://raw.githubusercontent.com/tandpfun/skill-icons/65dea6c4eaca7da319e552c09f4cf5a9a8dab2c8/icons/CSS.svg"> -
 <img align="center" alt="JavaScript" width="60px" src="https://raw.githubusercontent.com/tandpfun/skill-icons/65dea6c4eaca7da319e552c09f4cf5a9a8dab2c8/icons/JavaScript.svg"> -
-<img align="center" alt="English_Begginer" width="60px" src="https://cdn-icons-png.flaticon.com/512/1377/1377975.png"> <sup>Basico/Begginer</sup>
+<img align="center" alt="English_Begginer" width="60px" src="https://cdn-icons-png.flaticon.com/512/1377/1377975.png"> <sup>Beggine/A1</sup>
  
 </div>
 
